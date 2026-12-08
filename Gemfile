@@ -42,7 +42,7 @@ gem "tailwindcss-rails", "~> 4.7"
 
 gem "activeadmin"
 gem "activeadmin_assets"
-gem "rails-i18n", "~> 8.1.0"
+gem "rails-i18n", "~> 8.1.2"
 gem "active_storage_validations"
 gem 'active_analytics'
 gem "rolify"
